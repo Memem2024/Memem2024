@@ -10,7 +10,7 @@ I build interactive products and software with a focus on clarity, usability, an
 
 ## 📊 GitHub Overview
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Memem2024&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kira-Zzzz&layout=compact&theme=tokyonight)
 
 ---
 
